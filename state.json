@@ -1,7 +1,7 @@
 {
-  "sol_balance": 0.002389584,
+  "sol_balance": 0.002389585,
   "tokens": {},
-  "last_signature": "5E594WqfpGc3ZMr8H1HSF6B1CkraPUecQVw5XVuodW11XYfwc5KzQkEUqSiZvgCaBNDQfuv1BbFk2TaXViyUZcPj",
+  "last_signature": "5iF3HPdFA2LgEvqNK2gXWT4tUWkrYo33WXCB8B1orFmWSBMKtbGtz5jyUtokYESCKS7J7eyNShFJzVjLgRu3B35p",
   "price_history": {
     "347k5f1WLRYe81roRcLBWDR6k3eCRunaqetQPW6pbonk": [
       {
@@ -2009,7 +2009,7 @@
         "decimals": 6
       },
       "Cv3uYoAfSfPVYnNXY4iSw1KzuDVdPFFXLAPxkqAAo7jE": {
-        "amount": 385018.455219,
+        "amount": 386505.525815,
         "decimals": 6
       },
       "8fm3BJcvjZjdWsu9XPCY4fMQQbgpYXrD5nG8EdM5aWTF": {
@@ -2035,7 +2035,7 @@
         "decimals": 6
       },
       "5dyY84u3TnGtqCvGujQu8fDg9naZnGxQd2KBDD53z7Ke": {
-        "amount": 173747490.490136,
+        "amount": 174453259.707218,
         "decimals": 6
       },
       "7JFciymTYDELn5avys8r1ut3dbKHYQsX2Hud5jDihC3e": {
@@ -2043,11 +2043,11 @@
         "decimals": 6
       },
       "EgfMKSEnvgjH44N9qh2732Nro8dP5gAUddewcCZBq5zt": {
-        "amount": 377657746.56329,
+        "amount": 379139365.709211,
         "decimals": 6
       },
       "DkWWsdkjjdAioJYb19iCAXR1zR5QGyvFACKKhva8zJda": {
-        "amount": 130570417.14021,
+        "amount": 130896937.869148,
         "decimals": 6
       },
       "2QPTVtkxC1HWkyQjUqc8hZ3rYmkNS5L6nFopkuUj22EM": {
@@ -2059,23 +2059,23 @@
         "decimals": 6
       },
       "ANKDuvhNt2H5gm4VM5LJbQV3VQoHeWaEJgMcEudogDB7": {
-        "amount": 70482685.292402,
+        "amount": 70789138.85773,
         "decimals": 6
       },
       "7Z61irmPKihbMYRBdWaGw6ZzUyeBMjvdFjNhEc4h4AsX": {
-        "amount": 641325123.438098,
+        "amount": 644462072.753782,
         "decimals": 6
       },
       "AgEaRTBf5mTeV9N6Kg48eir1mRLWScUdSBmRwYFCq2kS": {
-        "amount": 564942702.463835,
+        "amount": 567799375.390734,
         "decimals": 6
       },
       "2Nawfia3sPV6aiWFTih2Xy7p3z1bmDaBis91PvW3TThF": {
-        "amount": 593013676.133533,
+        "amount": 595328917.503384,
         "decimals": 6
       },
       "E2yvt1KvMRc28r6q4gwMEnJ7Zqem6oZ9fW5rq5X4KvfZ": {
-        "amount": 22739126.624902,
+        "amount": 22838313.02811,
         "decimals": 6
       },
       "KZ3Vm41fr1GV61ze6LxGaFyMft18Yn1Szhy5aNHwnQM": {
@@ -2091,7 +2091,7 @@
         "decimals": 6
       },
       "8BaEBpBytseU74fJdknPE6CQRMPwcQ2WWF97yzsDh4dX": {
-        "amount": 258455345.312082,
+        "amount": 259342898.718475,
         "decimals": 6
       }
     }
