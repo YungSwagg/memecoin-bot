@@ -1076,7 +1076,8 @@
       "wallet_buy": 1788998261.9482696
     },
     "5cVzXu6bkFBxrzb2YfgrLEmTkuiEN8ibN7TmUs8WPPwX:EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
-      "wallet_buy": 1798484839.1510973
+      "wallet_buy": 1798484839.1510973,
+      "wallet_sell": 1798655983.6459682
     }
   },
   "reference_price": {
@@ -1988,7 +1989,7 @@
         "decimals": 6
       },
       "APFKoKUY5pBVhfQs82PP9mcTahnCWbAESJgyuSrsSBcL": {
-        "amount": 418389.166812,
+        "amount": 419847.117903,
         "decimals": 6
       },
       "BWVLAfrGMbu3oUsza5ZWHcysDZPfB3hPyNfUCPv1p7Y7": {
@@ -2012,7 +2013,7 @@
         "decimals": 6
       },
       "Cv3uYoAfSfPVYnNXY4iSw1KzuDVdPFFXLAPxkqAAo7jE": {
-        "amount": 448196.364547,
+        "amount": 449585.69621,
         "decimals": 6
       },
       "8fm3BJcvjZjdWsu9XPCY4fMQQbgpYXrD5nG8EdM5aWTF": {
@@ -2034,7 +2035,7 @@
         "decimals": 6
       },
       "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
-        "amount": 16.947997,
+        "amount": 0.373099,
         "decimals": 6
       },
       "J9G7jgc6tiwPuSwApXgtenJCxP33onkRWiqK5wX4iWub": {
@@ -2042,7 +2043,7 @@
         "decimals": 6
       },
       "5dyY84u3TnGtqCvGujQu8fDg9naZnGxQd2KBDD53z7Ke": {
-        "amount": 195249321.31064,
+        "amount": 195895029.233999,
         "decimals": 6
       },
       "7JFciymTYDELn5avys8r1ut3dbKHYQsX2Hud5jDihC3e": {
@@ -2050,11 +2051,11 @@
         "decimals": 6
       },
       "EgfMKSEnvgjH44N9qh2732Nro8dP5gAUddewcCZBq5zt": {
-        "amount": 434384518.726071,
+        "amount": 436058857.339086,
         "decimals": 6
       },
       "DkWWsdkjjdAioJYb19iCAXR1zR5QGyvFACKKhva8zJda": {
-        "amount": 147110118.443401,
+        "amount": 147529967.085346,
         "decimals": 6
       },
       "2QPTVtkxC1HWkyQjUqc8hZ3rYmkNS5L6nFopkuUj22EM": {
@@ -2066,23 +2067,23 @@
         "decimals": 6
       },
       "ANKDuvhNt2H5gm4VM5LJbQV3VQoHeWaEJgMcEudogDB7": {
-        "amount": 80800476.472365,
+        "amount": 81172176.983162,
         "decimals": 6
       },
       "7Z61irmPKihbMYRBdWaGw6ZzUyeBMjvdFjNhEc4h4AsX": {
-        "amount": 731042653.094986,
+        "amount": 733502928.935944,
         "decimals": 6
       },
       "AgEaRTBf5mTeV9N6Kg48eir1mRLWScUdSBmRwYFCq2kS": {
-        "amount": 646764831.439557,
+        "amount": 649400555.315725,
         "decimals": 6
       },
       "2Nawfia3sPV6aiWFTih2Xy7p3z1bmDaBis91PvW3TThF": {
-        "amount": 664776310.263641,
+        "amount": 667500037.24817,
         "decimals": 6
       },
       "E2yvt1KvMRc28r6q4gwMEnJ7Zqem6oZ9fW5rq5X4KvfZ": {
-        "amount": 26266486.056549,
+        "amount": 26385242.900923,
         "decimals": 6
       },
       "KZ3Vm41fr1GV61ze6LxGaFyMft18Yn1Szhy5aNHwnQM": {
@@ -2094,7 +2095,7 @@
         "decimals": 6
       },
       "8BaEBpBytseU74fJdknPE6CQRMPwcQ2WWF97yzsDh4dX": {
-        "amount": 295233971.388602,
+        "amount": 296010425.912757,
         "decimals": 6
       }
     }
